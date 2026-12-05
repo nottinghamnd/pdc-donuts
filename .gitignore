@@ -1,0 +1,4 @@
+.aws-sam/
+samconfig.toml
+site/config.js
+__pycache__/

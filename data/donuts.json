@@ -1,0 +1,46 @@
+{
+  "stores": [
+    {
+      "id": "provo",
+      "name": "Provo",
+      "location": "Provo, Utah",
+      "tagline": "The classics, done right since day one.",
+      "items": [
+        {"id": "glazed", "name": "Original Glazed", "description": "Light, airy yeast ring with a thin, crackly sugar glaze.", "price": 1.49, "rating": 4.8, "calories": 190, "image": "glazed.svg"},
+        {"id": "maple-bar", "name": "Maple Bar", "description": "Long john topped with a thick maple icing.", "price": 2.29, "rating": 4.7, "calories": 310, "image": "maple-bar.svg"},
+        {"id": "boston-cream", "name": "Boston Cream", "description": "Filled with vanilla custard and dipped in chocolate.", "price": 2.49, "rating": 4.6, "calories": 300, "image": "boston-cream.svg"},
+        {"id": "chocolate-sprinkle", "name": "Chocolate Sprinkle", "description": "Chocolate-iced ring covered in rainbow sprinkles.", "price": 1.79, "rating": 4.5, "calories": 260, "image": "chocolate-sprinkle.svg"},
+        {"id": "apple-fritter", "name": "Apple Fritter", "description": "Cinnamon apple pieces folded into dough and glazed.", "price": 2.99, "rating": 4.9, "calories": 420, "image": "apple-fritter.svg"},
+        {"id": "raspberry-jelly", "name": "Raspberry Jelly", "description": "Powdered-sugar round filled with raspberry jam.", "price": 2.19, "rating": 4.4, "calories": 270, "image": "raspberry-jelly.svg"}
+      ]
+    },
+    {
+      "id": "kyoto",
+      "name": "Kyoto",
+      "location": "Kyoto, Japan",
+      "tagline": "Seasonal flavors, delicately sweet.",
+      "items": [
+        {"id": "glazed", "name": "Original Glazed", "description": "Our signature glaze, a little less sweet for Kyoto.", "price": 1.59, "rating": 4.7, "calories": 180, "image": "glazed.svg"},
+        {"id": "matcha", "name": "Uji Matcha", "description": "Stone-ground Uji matcha glaze with a slightly bitter finish.", "price": 2.39, "rating": 4.9, "calories": 220, "image": "matcha.svg"},
+        {"id": "black-sesame", "name": "Black Sesame", "description": "Toasted black sesame icing with whole roasted seeds.", "price": 2.29, "rating": 4.6, "calories": 240, "image": "black-sesame.svg"},
+        {"id": "sakura", "name": "Sakura", "description": "Cherry blossom icing, available in spring only.", "price": 2.49, "rating": 4.8, "calories": 210, "image": "sakura.svg"},
+        {"id": "yuzu", "name": "Yuzu Citrus", "description": "Bright yuzu glaze that tastes like grapefruit and mandarin.", "price": 2.29, "rating": 4.5, "calories": 200, "image": "yuzu.svg"},
+        {"id": "hojicha", "name": "Hojicha Drizzle", "description": "Roasted green tea icing with a caramel drizzle.", "price": 2.39, "rating": 4.6, "calories": 230, "image": "hojicha.svg"}
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "location": "Paris, France",
+      "tagline": "Pâtisserie flavors on a donut.",
+      "items": [
+        {"id": "glazed", "name": "Original Glazed", "description": "Our signature yeast ring with sugar glaze.", "price": 1.69, "rating": 4.6, "calories": 190, "image": "glazed.svg"},
+        {"id": "creme-brulee", "name": "Crème Brûlée", "description": "Vanilla bean custard inside a torched sugar top.", "price": 3.29, "rating": 4.9, "calories": 330, "image": "creme-brulee.svg"},
+        {"id": "pistachio", "name": "Pistachio", "description": "Pistachio cream icing topped with chopped Sicilian pistachios.", "price": 2.89, "rating": 4.7, "calories": 290, "image": "pistachio.svg"},
+        {"id": "lavender-honey", "name": "Lavender Honey", "description": "Provence lavender glaze with a wildflower honey drizzle.", "price": 2.79, "rating": 4.5, "calories": 240, "image": "lavender-honey.svg"},
+        {"id": "salted-caramel", "name": "Salted Caramel", "description": "Caramel icing finished with flaky fleur de sel.", "price": 2.69, "rating": 4.8, "calories": 280, "image": "salted-caramel.svg"},
+        {"id": "rose-raspberry", "name": "Rose Raspberry", "description": "Rose icing with freeze-dried raspberry pieces.", "price": 2.89, "rating": 4.6, "calories": 250, "image": "rose-raspberry.svg"}
+      ]
+    }
+  ]
+}

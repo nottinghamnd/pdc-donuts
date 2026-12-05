@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paradise Donut Company · Store Menu</title>
+  <meta name="description" content="Browse each Paradise Donut Company store's donut menu.">
+  <link rel="icon" href="images/glazed.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" fill="#D9A066"/>
+          <path d="M24 7c6 0 12 3 15 8 3 5 2 12-1 16-3 5-9 9-14 9S13 36 10 31c-3-4-4-11-1-16 3-5 9-8 15-8z" fill="#F48FB1"/>
+          <circle cx="24" cy="24" r="7" fill="#FFF8F0"/>
+          <rect x="15" y="14" width="5" height="2" rx="1" fill="#fff" transform="rotate(-30 17 15)"/>
+          <rect x="29" y="12" width="5" height="2" rx="1" fill="#FFD166" transform="rotate(25 31 13)"/>
+          <rect x="32" y="28" width="5" height="2" rx="1" fill="#4CC9F0" transform="rotate(-50 34 29)"/>
+          <rect x="12" y="29" width="5" height="2" rx="1" fill="#06D6A0" transform="rotate(40 14 30)"/>
+        </svg>
+        <span>Paradise Donut <em>Co.</em></span>
+      </a>
+      <nav class="store-nav" aria-label="Choose a store">
+        <label for="store-select" class="visually-hidden">Store</label>
+        <select id="store-select" disabled>
+          <option>Loading stores…</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow" id="store-location">&nbsp;</p>
+        <h1 id="store-name">Fresh today</h1>
+        <p class="tagline" id="store-tagline">Pick a store to see what's on the rack.</p>
+        <div class="store-pills" id="store-pills" role="tablist" aria-label="Stores"></div>
+      </div>
+    </section>
+
+    <section class="wrap menu" aria-live="polite">
+      <div class="menu-head">
+        <h2>Today's menu</h2>
+        <p id="item-count" class="muted"></p>
+      </div>
+      <div id="status" class="status" hidden></div>
+      <ul id="grid" class="grid"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Paradise Donut Company · 31,000 stores and counting</p>
+      <p class="muted">Prototype menu running on Amazon S3, CloudFront, API Gateway, Lambda and DynamoDB.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Maple Bar">
+<rect width="400" height="300" fill="#F7E8D8"/>
+<ellipse cx="200" cy="258" rx="130" ry="16" fill="#000" opacity="0.08"/>
+<rect x="70" y="115" width="260" height="110" rx="52" fill="#B77B3F"/><rect x="70" y="105" width="260" height="110" rx="52" fill="#D9A066"/><rect x="82" y="113" width="236" height="80" rx="40" fill="#9A5B23"/><rect x="110" y="121" width="150" height="16" rx="8" fill="#fff" opacity="0.16"/>
+</svg>
